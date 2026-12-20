@@ -1,0 +1,23 @@
+{
+  "pflege": {
+    "versionCode": 27,
+    "versionName": "26.0",
+    "url": "https://github.com/malali01011997-arch/Pflege-Lernen-mit-M.A-v25/releases/download/M.A/Pflegeassistent-Study-v27.apk",
+    "minVersion": 27,
+    "maintenance": false,
+    "message": {
+      "ar": "",
+      "de": "",
+      "en": "",
+      "fr": "",
+      "uk": ""
+    },
+    "notes": {
+      "ar": "تحكم كامل عن بُعد بالإصدارات: تحديث إجباري عند إيقاف النسخ القديمة، وضع صيانة، ورسائل داخل التطبيق.",
+      "de": "Volle Fernsteuerung der Versionen: Pflicht-Update bei gestoppten alten Versionen, Wartungsmodus und Nachrichten in der App.",
+      "en": "Full remote version control: forced update when old versions are stopped, maintenance mode and in-app messages.",
+      "fr": "Contrôle complet des versions à distance : mise à jour obligatoire quand les anciennes versions sont arrêtées, mode maintenance et messages dans l'application.",
+      "uk": "Повне дистанційне керування версіями: обов'язкове оновлення, коли старі версії зупинено, режим обслуговування та повідомлення в застосунку."
+    }
+  }
+}
